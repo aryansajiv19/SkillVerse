@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/14bd5aa6-041c-4cea-8e70-698c8ebd8937
 
 SkillVerse is for self-taught and early-career developers who know where they want to get to but not what to learn next. Skills are nodes in a prerequisite graph, rendered as a star map. Selecting any skill produces an ordered learning path, and each step has a lesson, curated free resources, practice exercises and a knowledge check.
 
-The project began as a hackathon prototype that kept all progress in the browser. It was rebuilt as a full-stack application in which PostgreSQL is the single source of truth for progress, grading and rankings.
+The project began as a 48-hour prototype by a team of four at MLH GreatUniHack 2025, where it placed 2nd of 50+ teams. That version kept all progress in the browser. In September 2026 it was rebuilt as a full-stack application in which PostgreSQL is the single source of truth for progress, grading and rankings.
 
 ## Highlights
 
@@ -147,4 +147,4 @@ e2e/                     Playwright tests
 
 ---
 
-Built by [Aryan Sajiv](https://github.com/aryansajiv19). The original hackathon prototype was created with Divyansh Jhajhria.
+Full-stack version by [Aryan Sajiv](https://github.com/aryansajiv19). The original hackathon prototype was created by a team of four, including Divyansh Jhajhria.
